@@ -19,3 +19,10 @@ Code sessions the Desktop app starts.
 
 In the Desktop app alone: click + next to the prompt box, then Plugins, Add marketplace with
 `blueberrybananasauce-maker/Berry-clips-videos`, then Add plugin.
+
+## watch (video skill)
+
+`.claude/skills/watch` is a copy of the MIT-licensed [watch skill](https://github.com/bradautomates/claude-video) (v0.3.2).
+Any Claude Code session opened on this repo, including cloud sessions, can use it: ask Claude to "use the watch skill
+on videos/rain_debt.mp4" or on a video URL, and it turns the video into timestamped frames and a transcript.
+It needs Python 3.10+, FFmpeg and yt-dlp (`pip install -U "yt-dlp[default]"`).
