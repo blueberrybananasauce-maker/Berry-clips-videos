@@ -1,0 +1,7 @@
+{
+  "name": "master-prompt",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "A bar above the prompt box with Claude Code's own numbers and a Master prompt button that rewrites your draft into a stronger prompt.",
+  "types": "./types/index.d.ts"
+}

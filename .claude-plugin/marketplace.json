@@ -1,0 +1,5 @@
+{
+  "name": "berry-mods",
+  "owner": { "name": "blueberrybananasauce-maker" },
+  "plugins": [{ "name": "master-prompt", "source": "./plugins/master-prompt" }]
+}
